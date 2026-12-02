@@ -1,20 +1,27 @@
 {
-  "pobrano": "2026-12-01T16:02:32.209Z",
+  "pobrano": "2026-12-02T15:07:30.105Z",
   "zrodla": [
     {
       "nazwa": "Urząd Miejski w Brodnicy",
       "url": "https://www.portal.brodnica.pl/aktualnosci.xml",
       "wpisow": 10,
-      "sprawdzono": "2026-12-01T16:02:32.209Z"
+      "sprawdzono": "2026-12-02T15:07:30.105Z"
     },
     {
       "nazwa": "PSSE w Brodnicy",
       "url": "https://www.gov.pl/web/psse-brodnica/komunikaty",
       "wpisow": 10,
-      "sprawdzono": "2026-12-01T16:02:32.209Z"
+      "sprawdzono": "2026-12-02T15:07:30.105Z"
     }
   ],
   "komunikaty": [
+    {
+      "data": "2026-12-02",
+      "tytul": "Ostrzeżenie meteorologiczne - opady marznące",
+      "url": "https://www.portal.brodnica.pl/aktualnosc-5890-ostrzezenie_meteorologiczne_opady.html",
+      "zrodlo": "Urząd Miejski w Brodnicy",
+      "waga": "info"
+    },
     {
       "data": "2026-11-23",
       "tytul": "Do 31 grudnia czas na zakup i montaż ogrzewania elektrycznego",

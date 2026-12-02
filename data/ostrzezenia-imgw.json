@@ -2,8 +2,19 @@
   "zrodlo": "IMGW-PIB — dane publiczne",
   "api": "https://danepubliczne.imgw.pl/api/data/warningsmeteo",
   "teryt": "0402",
-  "pobrano": "2026-12-01T16:02:32.171Z",
+  "pobrano": "2026-12-02T15:07:30.046Z",
   "komunikat_api": null,
-  "liczba": 0,
-  "ostrzezenia": []
+  "liczba": 1,
+  "ostrzezenia": [
+    {
+      "zdarzenie": "Opady marznące",
+      "stopien": "1",
+      "od": "2026-12-03 01:00:00",
+      "do": "2026-12-03 12:00:00",
+      "tresc": "Okresami prognozowane są słabe opady marznącego deszczu powodujące gołoledź.",
+      "komentarz": "Brak.",
+      "biuro": "Centralne Biuro Prognoz Meteorologicznych w Warszawie",
+      "opublikowano": "2026-12-02 05:54:00"
+    }
+  ]
 }
