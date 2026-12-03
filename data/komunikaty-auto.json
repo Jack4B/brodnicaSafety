@@ -1,24 +1,24 @@
 {
-  "pobrano": "2026-12-02T15:07:30.105Z",
+  "pobrano": "2026-12-03T17:18:04.156Z",
   "zrodla": [
     {
       "nazwa": "Urząd Miejski w Brodnicy",
       "url": "https://www.portal.brodnica.pl/aktualnosci.xml",
       "wpisow": 10,
-      "sprawdzono": "2026-12-02T15:07:30.105Z"
+      "sprawdzono": "2026-12-03T17:18:04.156Z"
     },
     {
       "nazwa": "PSSE w Brodnicy",
       "url": "https://www.gov.pl/web/psse-brodnica/komunikaty",
       "wpisow": 10,
-      "sprawdzono": "2026-12-02T15:07:30.105Z"
+      "sprawdzono": "2026-12-03T17:18:04.156Z"
     }
   ],
   "komunikaty": [
     {
-      "data": "2026-12-02",
+      "data": "2026-12-03",
       "tytul": "Ostrzeżenie meteorologiczne - opady marznące",
-      "url": "https://www.portal.brodnica.pl/aktualnosc-5890-ostrzezenie_meteorologiczne_opady.html",
+      "url": "https://www.portal.brodnica.pl/aktualnosc-5893-ostrzezenie_meteorologiczne_opady.html",
       "zrodlo": "Urząd Miejski w Brodnicy",
       "waga": "info"
     },
