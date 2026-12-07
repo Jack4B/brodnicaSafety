@@ -2,29 +2,8 @@
   "zrodlo": "IMGW-PIB — dane publiczne",
   "api": "https://danepubliczne.imgw.pl/api/data/warningsmeteo",
   "teryt": "0402",
-  "pobrano": "2026-12-07T02:32:22.231Z",
+  "pobrano": "2026-12-07T13:19:30.846Z",
   "komunikat_api": null,
-  "liczba": 2,
-  "ostrzezenia": [
-    {
-      "zdarzenie": "Opady marznące",
-      "stopien": "1",
-      "od": "2026-12-06 18:00:00",
-      "do": "2026-12-07 12:00:00",
-      "tresc": "Okresami prognozowane są słabe opady marznącego deszczu lub mżawki powodujące gołoledź.",
-      "komentarz": "Ostrzeżenie może być kontynuowane. ",
-      "biuro": "Centralne Biuro Prognoz Meteorologicznych w Warszawie",
-      "opublikowano": "2026-12-06 09:53:00"
-    },
-    {
-      "zdarzenie": "Gęsta mgła",
-      "stopien": "1",
-      "od": "2026-12-06 16:00:00",
-      "do": "2026-12-07 10:00:00",
-      "tresc": "Prognozuje się gęste mgły, w zasięgu których widzialność będzie miejscami wynosić poniżej 200 m.",
-      "komentarz": "Brak.",
-      "biuro": "Centralne Biuro Prognoz Meteorologicznych w Warszawie",
-      "opublikowano": "2026-12-06 06:32:00"
-    }
-  ]
+  "liczba": 0,
+  "ostrzezenia": []
 }
