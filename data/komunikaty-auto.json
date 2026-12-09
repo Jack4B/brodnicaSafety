@@ -1,20 +1,27 @@
 {
-  "pobrano": "2026-12-09T05:42:42.743Z",
+  "pobrano": "2026-12-09T20:53:57.931Z",
   "zrodla": [
     {
       "nazwa": "Urząd Miejski w Brodnicy",
       "url": "https://www.portal.brodnica.pl/aktualnosci.xml",
       "wpisow": 10,
-      "sprawdzono": "2026-12-09T05:42:42.743Z"
+      "sprawdzono": "2026-12-09T20:53:57.931Z"
     },
     {
       "nazwa": "PSSE w Brodnicy",
       "url": "https://www.gov.pl/web/psse-brodnica/komunikaty",
       "wpisow": 10,
-      "sprawdzono": "2026-12-09T05:42:42.743Z"
+      "sprawdzono": "2026-12-09T20:53:57.931Z"
     }
   ],
   "komunikaty": [
+    {
+      "data": "2026-12-09",
+      "tytul": "Uwaga na marznące opady!",
+      "url": "https://www.portal.brodnica.pl/aktualnosc-5899-uwaga_na_marznace_opady.html",
+      "zrodlo": "Urząd Miejski w Brodnicy",
+      "waga": "info"
+    },
     {
       "data": "2026-12-04",
       "tytul": "Uwaga! Utrudnienia w ruchu drogowym w związku ze Świątecznym Spotkaniem Mieszkańców Brodnicy.",
