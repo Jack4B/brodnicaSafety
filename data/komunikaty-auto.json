@@ -1,17 +1,17 @@
 {
-  "pobrano": "2026-12-09T20:53:57.931Z",
+  "pobrano": "2026-12-10T09:33:31.587Z",
   "zrodla": [
     {
       "nazwa": "Urząd Miejski w Brodnicy",
       "url": "https://www.portal.brodnica.pl/aktualnosci.xml",
       "wpisow": 10,
-      "sprawdzono": "2026-12-09T20:53:57.931Z"
+      "sprawdzono": "2026-12-10T09:33:31.587Z"
     },
     {
       "nazwa": "PSSE w Brodnicy",
       "url": "https://www.gov.pl/web/psse-brodnica/komunikaty",
       "wpisow": 10,
-      "sprawdzono": "2026-12-09T20:53:57.931Z"
+      "sprawdzono": "2026-12-10T09:33:31.587Z"
     }
   ],
   "komunikaty": [
