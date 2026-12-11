@@ -1,24 +1,24 @@
 {
-  "pobrano": "2026-12-10T09:33:31.587Z",
+  "pobrano": "2026-12-11T05:51:47.888Z",
   "zrodla": [
     {
       "nazwa": "Urząd Miejski w Brodnicy",
       "url": "https://www.portal.brodnica.pl/aktualnosci.xml",
       "wpisow": 10,
-      "sprawdzono": "2026-12-10T09:33:31.587Z"
+      "sprawdzono": "2026-12-11T05:51:47.888Z"
     },
     {
       "nazwa": "PSSE w Brodnicy",
       "url": "https://www.gov.pl/web/psse-brodnica/komunikaty",
       "wpisow": 10,
-      "sprawdzono": "2026-12-10T09:33:31.587Z"
+      "sprawdzono": "2026-12-11T05:51:47.888Z"
     }
   ],
   "komunikaty": [
     {
-      "data": "2026-12-09",
-      "tytul": "Uwaga na marznące opady!",
-      "url": "https://www.portal.brodnica.pl/aktualnosc-5899-uwaga_na_marznace_opady.html",
+      "data": "2026-12-10",
+      "tytul": "Intensywne opady śniegu",
+      "url": "https://www.portal.brodnica.pl/aktualnosc-5902-intensywne_opady_sniegu.html",
       "zrodlo": "Urząd Miejski w Brodnicy",
       "waga": "info"
     },
