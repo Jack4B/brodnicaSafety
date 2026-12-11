@@ -2,19 +2,8 @@
   "zrodlo": "IMGW-PIB — dane publiczne",
   "api": "https://danepubliczne.imgw.pl/api/data/warningsmeteo",
   "teryt": "0402",
-  "pobrano": "2026-12-11T05:51:47.719Z",
+  "pobrano": "2026-12-11T23:26:33.496Z",
   "komunikat_api": null,
-  "liczba": 1,
-  "ostrzezenia": [
-    {
-      "zdarzenie": "Intensywne opady śniegu",
-      "stopien": "1",
-      "od": "2026-12-10 22:00:00",
-      "do": "2026-12-11 12:00:00",
-      "tresc": "Prognozowane są opady śniegu powodujące miejscami przyrost pokrywy śnieżnej o około 10 cm.",
-      "komentarz": "Brak.",
-      "biuro": "Centralne Biuro Prognoz Meteorologicznych w Warszawie",
-      "opublikowano": "2026-12-10 12:25:00"
-    }
-  ]
+  "liczba": 0,
+  "ostrzezenia": []
 }
