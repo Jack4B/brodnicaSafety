@@ -2,8 +2,19 @@
   "zrodlo": "IMGW-PIB — dane publiczne",
   "api": "https://danepubliczne.imgw.pl/api/data/warningsmeteo",
   "teryt": "0402",
-  "pobrano": "2026-12-11T23:26:33.496Z",
+  "pobrano": "2026-12-12T14:46:42.231Z",
   "komunikat_api": null,
-  "liczba": 0,
-  "ostrzezenia": []
+  "liczba": 1,
+  "ostrzezenia": [
+    {
+      "zdarzenie": "Oblodzenie",
+      "stopien": "1",
+      "od": "2026-12-12 17:00:00",
+      "do": "2026-12-13 00:00:00",
+      "tresc": "Prognozuje się zamarzanie mokrej nawierzchni dróg i chodników po opadach deszczu ze śniegiem i mokrego śniegu powodujące ich oblodzenie. Temperatura minimalna około -4°C, temperatura minimalna przy gruncie około -6°C. Ujemna temperatura powietrza utrzymywać się będzie również w kolejnych dniach.",
+      "komentarz": "Brak.",
+      "biuro": "Centralne Biuro Prognoz Meteorologicznych w Warszawie",
+      "opublikowano": "2026-12-12 11:37:00"
+    }
+  ]
 }
