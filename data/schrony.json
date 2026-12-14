@@ -3,8 +3,8 @@
   "zbior": "https://dane.gov.pl/pl/dataset/28058,punkty-schronienia-w-polsce",
   "plik": "https://gdziesieukryc.pl/PS_XML/punkty_schronienia.csv",
   "licencja": "CC BY 4.0",
-  "dane_z": "2026-11-30",
-  "pobrano": "2026-12-07T16:14:45.038Z",
+  "dane_z": "2026-12-07",
+  "pobrano": "2026-12-14T21:35:43.001Z",
   "filtr": {
     "powiat": "brodnicki",
     "miejscowosc": "brodnica"
@@ -25,7 +25,7 @@
     "lat": "Szerokosc geograficzna",
     "lon": "Dlugosc geograficzna"
   },
-  "liczba": 221,
+  "liczba": 217,
   "punkty": [
     {
       "id": "OZO-898DDA416D31",
@@ -483,32 +483,6 @@
       "lon": 19.4018598747248
     },
     {
-      "id": "OZO-ABF5B8F91D67",
-      "nazwa": "Miejsce ochronne",
-      "typ": "Obiekt ochrony ludności",
-      "opis": "",
-      "dostepnosc": "Określone godziny",
-      "miejscowosc": "Brodnica",
-      "adres": "ul. Kamionka 18",
-      "gmina": "Brodnica",
-      "pojemnosc": null,
-      "lat": 53.2596772348499,
-      "lon": 19.4011205639414
-    },
-    {
-      "id": "OZO-EA0DB072C6AB",
-      "nazwa": "Miejsce ochronne",
-      "typ": "Obiekt ochrony ludności",
-      "opis": "",
-      "dostepnosc": "Określone godziny",
-      "miejscowosc": "Brodnica",
-      "adres": "ul. Kamionka 23",
-      "gmina": "Brodnica",
-      "pojemnosc": null,
-      "lat": 53.2596796821768,
-      "lon": 19.3996728428982
-    },
-    {
       "id": "OZO-922FEAF57040",
       "nazwa": "Miejsce ochronne",
       "typ": "Obiekt ochrony ludności",
@@ -728,19 +702,6 @@
       "pojemnosc": null,
       "lat": 53.2699592809162,
       "lon": 19.3995355923382
-    },
-    {
-      "id": "OZO-3AE3BEAAFD47",
-      "nazwa": "Miejsce ochronne",
-      "typ": "Obiekt ochrony ludności",
-      "opis": "",
-      "dostepnosc": "Całodobowa",
-      "miejscowosc": "Brodnica",
-      "adres": "ul. Kochanowskiego J. 2",
-      "gmina": "Brodnica",
-      "pojemnosc": null,
-      "lat": 53.2501516191535,
-      "lon": 19.4170815873107
     },
     {
       "id": "OZO-BCA456437B15",
@@ -1248,19 +1209,6 @@
       "pojemnosc": null,
       "lat": 53.2535712880578,
       "lon": 19.4011413280836
-    },
-    {
-      "id": "OZO-6E9722F2F996",
-      "nazwa": "Miejsce ochronne",
-      "typ": "Obiekt ochrony ludności",
-      "opis": "",
-      "dostepnosc": "Całodobowa",
-      "miejscowosc": "Brodnica",
-      "adres": "ul. Mostowa 8a",
-      "gmina": "Brodnica",
-      "pojemnosc": null,
-      "lat": 53.2545519485112,
-      "lon": 19.4018288873926
     },
     {
       "id": "OZO-B83AD9CC4A79",
