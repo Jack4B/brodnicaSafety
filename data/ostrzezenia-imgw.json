@@ -2,8 +2,19 @@
   "zrodlo": "IMGW-PIB — dane publiczne",
   "api": "https://danepubliczne.imgw.pl/api/data/warningsmeteo",
   "teryt": "0402",
-  "pobrano": "2026-12-19T05:08:29.441Z",
+  "pobrano": "2026-12-19T12:00:40.200Z",
   "komunikat_api": null,
-  "liczba": 0,
-  "ostrzezenia": []
+  "liczba": 1,
+  "ostrzezenia": [
+    {
+      "zdarzenie": "Gęsta mgła",
+      "stopien": "1",
+      "od": "2026-12-19 20:00:00",
+      "do": "2026-12-20 10:00:00",
+      "tresc": "Prognozuje się gęste mgły, w zasięgu których widzialność może miejscami wynosić poniżej 200 m.",
+      "komentarz": "Brak.",
+      "biuro": "Centralne Biuro Prognoz Meteorologicznych w Warszawie",
+      "opublikowano": "2026-12-19 11:53:00"
+    }
+  ]
 }
