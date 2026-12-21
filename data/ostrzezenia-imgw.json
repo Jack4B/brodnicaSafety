@@ -2,8 +2,8 @@
   "zrodlo": "IMGW-PIB — dane publiczne",
   "api": "https://danepubliczne.imgw.pl/api/data/warningsmeteo",
   "teryt": "0402",
-  "pobrano": "2026-12-21T05:36:59.523Z",
-  "komunikat_api": "Brak ostrzeżeń meteorologicznych",
+  "pobrano": "2026-12-21T12:19:36.991Z",
+  "komunikat_api": null,
   "liczba": 0,
   "ostrzezenia": []
 }

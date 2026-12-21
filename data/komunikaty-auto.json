@@ -1,17 +1,17 @@
 {
-  "pobrano": "2026-12-21T05:36:59.570Z",
+  "pobrano": "2026-12-21T12:19:37.209Z",
   "zrodla": [
     {
       "nazwa": "Urząd Miejski w Brodnicy",
       "url": "https://www.portal.brodnica.pl/aktualnosci.xml",
       "wpisow": 10,
-      "sprawdzono": "2026-12-21T05:36:59.570Z"
+      "sprawdzono": "2026-12-21T12:19:37.209Z"
     },
     {
       "nazwa": "PSSE w Brodnicy",
       "url": "https://www.gov.pl/web/psse-brodnica/komunikaty",
       "wpisow": 10,
-      "sprawdzono": "2026-12-21T05:36:59.570Z"
+      "sprawdzono": "2026-12-21T12:19:37.209Z"
     }
   ],
   "komunikaty": [
@@ -19,13 +19,6 @@
       "data": "2026-12-14",
       "tytul": "Ostrzeżenia meteorologiczne: Opady marznące",
       "url": "https://www.portal.brodnica.pl/aktualnosc-5906-ostrzezenia_meteorologiczne_opady.html",
-      "zrodlo": "Urząd Miejski w Brodnicy",
-      "waga": "info"
-    },
-    {
-      "data": "2026-12-14",
-      "tytul": "Punkty schronienia – nowe oznakowanie budynków",
-      "url": "https://www.portal.brodnica.pl/aktualnosc-5907-punkty_schronienia_nowe_oznakowanie.html",
       "zrodlo": "Urząd Miejski w Brodnicy",
       "waga": "info"
     },
