@@ -1,27 +1,20 @@
 {
-  "pobrano": "2026-12-21T12:19:37.209Z",
+  "pobrano": "2026-12-21T15:13:36.337Z",
   "zrodla": [
     {
       "nazwa": "Urząd Miejski w Brodnicy",
       "url": "https://www.portal.brodnica.pl/aktualnosci.xml",
       "wpisow": 10,
-      "sprawdzono": "2026-12-21T12:19:37.209Z"
+      "sprawdzono": "2026-12-21T15:13:36.337Z"
     },
     {
       "nazwa": "PSSE w Brodnicy",
       "url": "https://www.gov.pl/web/psse-brodnica/komunikaty",
       "wpisow": 10,
-      "sprawdzono": "2026-12-21T12:19:37.209Z"
+      "sprawdzono": "2026-12-21T15:13:36.337Z"
     }
   ],
   "komunikaty": [
-    {
-      "data": "2026-12-14",
-      "tytul": "Ostrzeżenia meteorologiczne: Opady marznące",
-      "url": "https://www.portal.brodnica.pl/aktualnosc-5906-ostrzezenia_meteorologiczne_opady.html",
-      "zrodlo": "Urząd Miejski w Brodnicy",
-      "waga": "info"
-    },
     {
       "data": "2026-08-14",
       "tytul": "Komunikaty dotyczące jakości wody w kąpieliskach na terenie powiatu brodnickiego",
