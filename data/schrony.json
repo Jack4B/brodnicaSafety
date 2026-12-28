@@ -3,8 +3,8 @@
   "zbior": "https://dane.gov.pl/pl/dataset/28058,punkty-schronienia-w-polsce",
   "plik": "https://gdziesieukryc.pl/PS_XML/punkty_schronienia.csv",
   "licencja": "CC BY 4.0",
-  "dane_z": "2026-12-14",
-  "pobrano": "2026-12-21T12:19:40.864Z",
+  "dane_z": "2026-12-21",
+  "pobrano": "2026-12-28T13:40:44.123Z",
   "filtr": {
     "powiat": "brodnicki",
     "miejscowosc": "brodnica"
